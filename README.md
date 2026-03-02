@@ -29,6 +29,20 @@ Download the binary for your platform from the [latest releases](https://github.
 
 See [Changelog](CHANGELOG.md) for release details
 
+
+### Python script
+If you prefer Python, this repository also includes a standalone script:
+
+```bash
+python3 rcon.py -a 127.0.0.1:16260 -p mypassword status
+```
+
+The Python script supports single-command and interactive modes and can read `rcon.yaml` like the Go CLI. For config-file support, install PyYAML:
+
+```bash
+pip install pyyaml
+```
+
 ### Docker
 ```bash
 docker pull outdead/rcon
